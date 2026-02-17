@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.mainpage-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 80%;
+  margin: 0 auto;
+
+  .mainpage-content {
+    /* text-align: center; */
+    padding: 40px;
+    flex: 1;
+
+    h1 {
+      font-family: "Poppins", sans-serif;
+      font-weight: 800;
+      font-style: normal;
+      font-size: 80px;
+      line-height: 90px;
+    }
+
+    p {
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-style: normal;
+      font-size: 1rem;
+      line-height: 26px;
+      margin-top: 20px;
+      color: #333;
+    }
+
+    .available{
+        color: #6c6868;
+        margin-bottom: 20px;
+    }
+    .buttons-container {
+      display: flex;
+      gap: 25px;
+      margin-top: 30px;
+
+      .shop-now-button {
+        background-color: #c40e0e;
+        color: white;
+        padding: 8px 20px;
+        border: none;
+        /* border-radius: 5px; */
+        font-size: 1.1rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        font-family: "Poppins", sans-serif;
+
+        &:hover {
+          background-color: #0056b3;
+        }
+      }
+
+      .category {
+        font-family: "Poppins", sans-serif;
+        cursor: pointer;
+        padding: 10px 20px;
+        transition: all 0.3s ease;
+        font-size: 1.1rem;
+        color: #333;
+      }
+    }
+
+    .social-icons{
+        display: flex;
+        gap: 15px;
+
+        .flipkart-img{
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+        }
+        .amazon-img{
+            width: 35px;
+            height: 35px;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+    }
+  }
+
+  .mainpage-img {
+    flex: 1;
+  }
+}
